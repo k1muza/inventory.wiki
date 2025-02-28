@@ -1,5 +1,3 @@
-# Deploying the Inventory Project to AWS
-
 Below is a step-by-step outline of how I deployed the Inventory Django project to an AWS EC2 instance using **gunicorn**, **Nginx**, and **systemd** for process management. It also covers configuring environment variables, collecting static files, managing the firewall, and more, based on my terminal history.
 
 ---
