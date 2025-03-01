@@ -1,5 +1,3 @@
-# Background Task Processing with DjangoQ
-
 This page describes how to set up and run [DjangoQ](https://django-q.readthedocs.io/en/latest/) as a background task scheduler and worker on your server. DjangoQ allows you to schedule recurring tasks and handle asynchronous jobs outside of the main Django process.
 
 ---
