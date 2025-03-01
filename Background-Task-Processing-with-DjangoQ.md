@@ -1,3 +1,5 @@
+# Background Task Processing with DjangoQ
+
 This page describes how to set up and run [DjangoQ](https://django-q.readthedocs.io/en/latest/) as a background task scheduler and worker on your server. DjangoQ allows you to schedule recurring tasks and handle asynchronous jobs outside of the main Django process.
 
 ---
@@ -7,7 +9,7 @@ This page describes how to set up and run [DjangoQ](https://django-q.readthedocs
 In your virtual environment (within your project directory), install DjangoQ:
 
 ```bash
-pip install django-q2
+pip install django-q
 ```
 Then add to your `settings.py`:
 
@@ -45,7 +47,7 @@ You should see logs indicating that DjangoQ is starting workers and listening fo
 
 ## 4. Create a Systemd Service for DjangoQ
 To have DjangoQ run automatically on system startup:
-1. Create a systemd service file in `/etc/systemd/system/djangoq.service`:
+1. **Create a systemd service file** in `/etc/systemd/system/djangoq.service`:
 
 ```bash
 sudo nano /etc/systemd/system/djangoq.service
@@ -53,7 +55,7 @@ sudo nano /etc/systemd/system/djangoq.service
 
 2. Add the following content, adjusting paths and user/group as needed:
 
-```bash
+```ini
 [Unit]
 Description=Django Q Cluster
 After=network.target
@@ -73,9 +75,9 @@ RestartSec=5
 [Install]
 WantedBy=multi-user.target
 ```
-- User: The system user that runs DjangoQ. Often the same user running your other services (e.g., ubuntu).
-- WorkingDirectory: Path to your Django project root (where manage.py is located).
-- ExecStart: Full path to your Python environment and the qcluster command.
+- **User**: The system user that runs DjangoQ. Often the same user running your other services (e.g., ubuntu).
+- **WorkingDirectory**: Path to your Django project root (where manage.py is located).
+- **ExecStart**: Full path to your Python environment and the qcluster command.
 
 ## 5. Enable and Start DjangoQ
 After creating the service file, run the following commands:
