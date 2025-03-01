@@ -7,7 +7,7 @@ This page describes how to set up and run [DjangoQ](https://django-q.readthedocs
 In your virtual environment (within your project directory), install DjangoQ:
 
 ```bash
-pip install django-q
+pip install django-q2
 ```
 Then add to your `settings.py`:
 
