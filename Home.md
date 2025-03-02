@@ -4,7 +4,7 @@ Welcome to the **Inventory Project** Wiki! This is the central hub for all the p
 
 ## Key Pages
 
-- **[Setting up the Project Locally](https://github.com/k1muza/inventory/wiki/Setting-up-the-Project-Locally)**
+- **[Setting up the Project Locally](https://github.com/k1muza/inventory/wiki/Setting-up-the-Project-Locally)**  
   How to setup the project locally, setting up Python and virtual environment, installing dependencies and running migrations, on a Linux instance preferably Ubuntu 24.04 version
 
 - **[Deployment to Virtual Server](./Deploying%20the%20Inventory%20Project%20to%20AWS)**  
